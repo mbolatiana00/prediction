@@ -4,7 +4,7 @@ from django.utils import timezone
 
 from market.models import OilPrice, OilPriceCandle
 
-INTERVAL_MINUTES = {"1m": 1, "15m": 15, "1h": 60, "1d": 1440}
+INTERVAL_MINUTES = {"1s":1,"1m": 1, "15m": 15, "1h": 60, "1d": 1440}
 
 
 class Command(BaseCommand):

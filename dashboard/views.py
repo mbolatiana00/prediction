@@ -55,10 +55,10 @@ def dashboard_data(request):
 
 def candles_data(request):
     code = request.GET.get("code", "BRENT_CRUDE_USD")
-    interval = request.GET.get("interval", "1h")
+    interval = request.GET.get("interval", "1m")
     limit = int(request.GET.get("limit", 200))
 
-    qs = OilPriceCandle.objects.filter(code=code, interval=interval).order_by("-period_start")#[:limit]
+    qs = OilPriceCandle.objects.filter(code=code, interval=interval).order_by("-period_start")[:limit]
     candles = list(reversed(qs))
 
     return JsonResponse({
