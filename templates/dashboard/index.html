@@ -2,7 +2,12 @@
 
 {% block content %}
 <div class="dashboard-container">
-    <h1>Prix du pétrole — Brent Crude</h1>
+    <div class="dashboard-header">
+        <h1>Brent Crude <span class="ticker">BRENT_CRUDE_USD</span></h1>
+        <div class="header-badges">
+            <span class="badge badge-live">● LIVE</span>
+        </div>
+    </div>
 
     <div class="stats-row">
         <div class="stat-card">
@@ -11,52 +16,225 @@
         </div>
         <div class="stat-card">
             <span class="stat-label">Prochain prix prédit</span>
-            <span class="stat-value" id="latest-prediction">--</span>
+            <span class="stat-value stat-predicted" id="latest-prediction">--</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-label">Variation prédite</span>
+            <span class="stat-value" id="predicted-change">--</span>
         </div>
         <div class="stat-card">
             <span class="stat-label">Dernière mise à jour</span>
-            <span class="stat-value" id="last-update">--</span>
+            <span class="stat-value stat-time" id="last-update">--</span>
         </div>
     </div>
 
-    <canvas id="priceChart" height="100"></canvas>
+    <div class="chart-panel">
+        <div class="chart-toolbar">
+            <span class="interval-label">1 min</span>
+            <span id="chart-error" class="chart-error"></span>
+        </div>
+        <div id="candleChart"></div>
+    </div>
 </div>
-<div id="candleChart" style="height: 400px;"></div>
 
 <script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
+const CODE = "BRENT_CRUDE_USD";
+const INTERVAL = "1m";
+const POLL_INTERVAL_MS = 10000;
+
 const chartContainer = document.getElementById("candleChart");
 const chart = LightweightCharts.createChart(chartContainer, {
-    layout: { background: { color: "#ffffff" }, textColor: "#0f172a" },
-    grid: { vertLines: { color: "#e2e8f0" }, horzLines: { color: "#e2e8f0" } },
-    timeScale: { timeVisible: true },
+    width: chartContainer.clientWidth,
+    height: 440,
+    layout: {
+        background: { color: "#0b0f19" },
+        textColor: "#8b93a7",
+        fontFamily: "'Inter', system-ui, sans-serif",
+    },
+    grid: {
+        vertLines: { color: "#161b28" },
+        horzLines: { color: "#161b28" },
+    },
+    crosshair: {
+        mode: LightweightCharts.CrosshairMode.Normal,
+        vertLine: { color: "#3b4254", labelBackgroundColor: "#1f2534" },
+        horzLine: { color: "#3b4254", labelBackgroundColor: "#1f2534" },
+    },
+    rightPriceScale: { borderColor: "#1f2534" },
+    timeScale: { borderColor: "#1f2534", timeVisible: true, secondsVisible: false },
 });
+
 const candleSeries = chart.addCandlestickSeries({
-    upColor: "#16a34a", downColor: "#dc2626",
+    upColor: "#00c896",
+    downColor: "#ef4b5f",
     borderVisible: false,
-    wickUpColor: "#16a34a", wickDownColor: "#dc2626",
+    wickUpColor: "#00c896",
+    wickDownColor: "#ef4b5f",
+});
+
+window.addEventListener("resize", () => {
+    chart.applyOptions({ width: chartContainer.clientWidth });
 });
 
 async function fetchCandles() {
-    const res = await fetch(`/candles/?code=BRENT_CRUDE_USD&interval=1m&limit=200`);
-    const data = await res.json();
-    candleSeries.setData(data.candles.map(c => ({
-        time: Math.floor(new Date(c.period_start).getTime() / 1000),
-        open: c.open, high: c.high, low: c.low, close: c.close,
-    })));
+    try {
+        const res = await fetch(`/candles/?code=${CODE}&interval=${INTERVAL}&limit=200`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        if (!data.candles || data.candles.length === 0) {
+            document.getElementById("chart-error").textContent =
+                "Aucune bougie disponible pour l'instant.";
+            return;
+        }
+        document.getElementById("chart-error").textContent = "";
+
+        candleSeries.setData(data.candles.map(c => ({
+            time: Math.floor(new Date(c.period_start).getTime() / 1000),
+            open: c.open, high: c.high, low: c.low, close: c.close,
+        })));
+    } catch (err) {
+        console.error("Erreur chargement bougies:", err);
+        document.getElementById("chart-error").textContent = "Erreur: " + err.message;
+    }
 }
-fetchCandles();
-setInterval(fetchCandles, 60000);
+
+async function fetchStats() {
+    try {
+        const res = await fetch(`/data/?code=${CODE}&limit=1`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        const priceEl = document.getElementById("latest-price");
+        const predEl = document.getElementById("latest-prediction");
+        const changeEl = document.getElementById("predicted-change");
+
+        priceEl.textContent = data.latest_price !== null ? `$${data.latest_price.toFixed(2)}` : "N/A";
+        predEl.textContent = data.latest_prediction !== null ? `$${data.latest_prediction.toFixed(2)}` : "N/A";
+
+        if (data.latest_price !== null && data.latest_prediction !== null) {
+            const diff = data.latest_prediction - data.latest_price;
+            const pct = (diff / data.latest_price) * 100;
+            changeEl.textContent = `${diff >= 0 ? "+" : ""}${pct.toFixed(2)}%`;
+            changeEl.className = "stat-value " + (diff >= 0 ? "stat-up" : "stat-down");
+        } else {
+            changeEl.textContent = "--";
+        }
+
+        document.getElementById("last-update").textContent =
+            new Date().toLocaleTimeString("fr-FR");
+    } catch (err) {
+        console.error("Erreur chargement stats:", err);
+    }
+}
+
+function refreshAll() {
+    fetchCandles();
+    fetchStats();
+}
+
+refreshAll();
+setInterval(refreshAll, POLL_INTERVAL_MS);
 </script>
 
 <style>
-.dashboard-container { max-width: 1000px; margin: 0 auto; padding: 2rem; }
-.stats-row { display: flex; gap: 1.5rem; margin-bottom: 2rem; }
-.stat-card {
-    flex: 1; background: #f8fafc; border: 1px solid #e2e8f0;
-    border-radius: 8px; padding: 1rem 1.5rem;
+.dashboard-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    background: #0b0f19;
+    color: #e2e6ee;
+    min-height: 100vh;
+    font-family: 'Inter', system-ui, sans-serif;
 }
-.stat-label { display: block; font-size: 0.85rem; color: #64748b; margin-bottom: 0.3rem; }
-.stat-value { display: block; font-size: 1.5rem; font-weight: 600; color: #0f172a; }
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+.dashboard-header h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #f1f3f9;
+    margin: 0;
+}
+.ticker {
+    font-size: 0.85rem;
+    color: #6b7280;
+    font-weight: 400;
+    margin-left: 0.5rem;
+}
+.badge-live {
+    color: #00c896;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.stat-card {
+    background: #12172589;
+    border: 1px solid #1f2534;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+}
+.stat-label {
+    display: block;
+    font-size: 0.78rem;
+    color: #6b7280;
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+.stat-value {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #f1f3f9;
+}
+.stat-predicted { color: #60a5fa; }
+.stat-up { color: #00c896; }
+.stat-down { color: #ef4b5f; }
+.stat-time { font-size: 1rem; color: #9ca3af; }
+
+.chart-panel {
+    background: #0b0f19;
+    border: 1px solid #1f2534;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.chart-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #1f2534;
+}
+.interval-label {
+    font-size: 0.8rem;
+    color: #9ca3af;
+    background: #161b28;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+}
+.chart-error {
+    color: #ef4b5f;
+    font-size: 0.85rem;
+}
+#candleChart {
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
 </style>
 {% endblock %}
