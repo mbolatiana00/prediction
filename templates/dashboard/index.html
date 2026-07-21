@@ -68,7 +68,7 @@
 
         .stats-row {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(5, 1fr);
             gap: 1rem;
             margin-bottom: 1.5rem;
         }
@@ -105,6 +105,13 @@
             overflow: hidden;
             margin-top: 0.5rem;
         }
+        .volume-panel {
+        margin-top: 1rem;
+        }
+    #volumeChart {
+    width: 100%;
+    height: 160px;
+    }
         .chart-toolbar {
             display: flex;
             align-items: center;
@@ -178,6 +185,10 @@
                 <span class="stat-value" id="latest-price">--</span>
             </div>
             <div class="stat-card">
+                <span class="stat-label">Tendance</span>
+                <span class="stat-value" id="trend-indicator">--</span>
+            </div>
+            <div class="stat-card">
                 <span class="stat-label">Prochain prix prédit</span>
                 <span class="stat-value stat-predicted" id="latest-prediction">--</span>
             </div>
@@ -191,200 +202,234 @@
             </div>
         </div>
 
-        <!-- Chart panel -->
         <div class="chart-panel">
             <div class="chart-toolbar">
-                <span class="interval-label">1 min</span>
+                <span class="interval-label" id="interval-badge">1h</span>
                 <span id="chart-error" class="chart-error"></span>
             </div>
             <div id="candleChart"></div>
         </div>
-    </div>
-
+        
+        <div class="chart-panel volume-panel">
+            <div class="chart-toolbar">
+                <span class="interval-label">Activité (points captés / bougie)</span>
+            </div>
+            <div id="volumeChart"></div>
+        </div>
     <!-- Lightweight Charts -->
     <script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js">
     </script>
     <script>
-        (function() {
-            // ---------- configuration ----------
-            const CODE = "BRENT_CRUDE_USD";
-            const INTERVAL = "1m";
-            const POLL_INTERVAL_MS = 10000;
+       (function () {
+    const CODE = "BRENT_CRUDE_USD";
+    const INTERVAL = "1h";
+    const POLL_INTERVAL_MS = 10000;
 
-            // ---------- chart initialisation ----------
-            const chartContainer = document.getElementById("candleChart");
-            const chart = LightweightCharts.createChart(chartContainer, {
-                width: chartContainer.clientWidth,
-                height: 440,
-                layout: {
-                    background: { color: "#0b0f19" },
-                    textColor: "#8b93a7",
-                    fontFamily: "'Inter', system-ui, sans-serif",
-                },
-                grid: {
-                    vertLines: { color: "#161b28" },
-                    horzLines: { color: "#161b28" },
-                },
-                crosshair: {
-                    mode: LightweightCharts.CrosshairMode.Normal,
-                    vertLine: { color: "#3b4254", labelBackgroundColor: "#1f2534" },
-                    horzLine: { color: "#3b4254", labelBackgroundColor: "#1f2534" },
-                },
-                rightPriceScale: { borderColor: "#1f2534" },
-                timeScale: { borderColor: "#1f2534", timeVisible: true, secondsVisible: false },
-            });
+    const chartContainer = document.getElementById("candleChart");
+    const chart = LightweightCharts.createChart(chartContainer, {
+        width: chartContainer.clientWidth,
+        height: 440,
+        layout: {
+            background: { color: "#0b0f19" },
+            textColor: "#8b93a7",
+            fontFamily: "'Inter', system-ui, sans-serif",
+        },
+        grid: {
+            vertLines: { color: "#161b28" },
+            horzLines: { color: "#161b28" },
+        },
+        crosshair: {
+            mode: LightweightCharts.CrosshairMode.Normal,
+            vertLine: { color: "#3b4254", labelBackgroundColor: "#1f2534" },
+            horzLine: { color: "#3b4254", labelBackgroundColor: "#1f2534" },
+        },
+        rightPriceScale: { borderColor: "#1f2534" },
+        timeScale: { borderColor: "#1f2534", timeVisible: true, secondsVisible: false },
+    });
 
-            const candleSeries = chart.addCandlestickSeries({
-                upColor: "#00c896",
-                downColor: "#ef4b5f",
-                borderVisible: false,
-                wickUpColor: "#00c896",
-                wickDownColor: "#ef4b5f",
-            });
+    const candleSeries = chart.addCandlestickSeries({
+        upColor: "#00c896",
+        downColor: "#ef4b5f",
+        borderVisible: false,
+        wickUpColor: "#00c896",
+        wickDownColor: "#ef4b5f",
+    });
 
-            window.addEventListener("resize", () => {
-                chart.applyOptions({ width: chartContainer.clientWidth });
-            });
+    const upLineSeries = chart.addLineSeries({
+        color: "#00c896",
+        lineWidth: 2,
+        priceLineVisible: false,
+        lastValueVisible: false,
+        crosshairMarkerVisible: false,
+    });
+    const downLineSeries = chart.addLineSeries({
+        color: "#ef4b5f",
+        lineWidth: 2,
+        priceLineVisible: false,
+        lastValueVisible: false,
+        crosshairMarkerVisible: false,
+    });
 
-            // ---------- data helpers (simulation avec données de l'image) ----------
-            // On génère des bougies qui reflètent l'image: prix autour de 94k, 97k, bearish engulfing.
-            // On utilise des données fictives mais cohérentes.
-            function generateMockCandles(count = 60) {
-                const candles = [];
-                let base = 94869.78; // prix mentionné dans l'image
-                const now = new Date();
-                // on remonte dans le temps pour avoir des données récentes
-                for (let i = count; i >= 0; i--) {
-                    const time = new Date(now.getTime() - i * 60000); // chaque minute
-                    // variation +/- pour donner du mouvement
-                    const variation = (Math.random() - 0.5) * 400;
-                    const open = base + variation;
-                    const high = open + Math.random() * 300 + 50;
-                    const low = open - Math.random() * 300 - 50;
-                    const close = open + (Math.random() - 0.5) * 500;
-                    candles.push({
-                        time: Math.floor(time.getTime() / 1000),
-                        open: parseFloat(open.toFixed(2)),
-                        high: parseFloat(high.toFixed(2)),
-                        low: parseFloat(low.toFixed(2)),
-                        close: parseFloat(close.toFixed(2)),
-                    });
-                    base = close;
-                }
-                // on force quelques valeurs pour coller à l'image (bearish engulfing)
-                if (candles.length > 5) {
-                    // on modifie les dernières pour montrer un bearish engulfing
-                    const last = candles.length - 1;
-                    const prev = candles.length - 2;
-                    if (candles[prev] && candles[last]) {
-                        // bougie précédente: haussière (close > open)
-                        candles[prev].open = 96000;
-                        candles[prev].close = 97000;
-                        candles[prev].high = 97500;
-                        candles[prev].low = 95500;
-                        // bougie actuelle: baissière, englobante (open > close, et open > prev.close, close < prev.open)
-                        candles[last].open = 97500;
-                        candles[last].close = 94000;
-                        candles[last].high = 98000;
-                        candles[last].low = 93500;
-                    }
-                    // on ajoute aussi des valeurs autour de 94869.78, 97000, 96000 etc.
-                    if (candles.length > 10) {
-                        candles[candles.length - 3].close = 94869.78;
-                        candles[candles.length - 3].open = 94500;
-                        candles[candles.length - 4].close = 97000;
-                    }
-                }
-                return candles;
+    window.addEventListener("resize", () => {
+        chart.applyOptions({ width: chartContainer.clientWidth });
+    });
+
+    function buildTrendLines(candleData) {
+        const upData = [];
+        const downData = [];
+
+        for (let i = 0; i < candleData.length; i++) {
+            const point = { time: candleData[i].time, value: candleData[i].close };
+            const isRising = i === 0 || candleData[i].close >= candleData[i - 1].close;
+
+            if (isRising) {
+                upData.push(point);
+                downData.push({ time: candleData[i].time, value: NaN });
+            } else {
+                downData.push(point);
+                upData.push({ time: candleData[i].time, value: NaN });
+            }
+        }
+        return { upData, downData };
+    }
+
+    function updateTrendIndicator(candleData) {
+        const trendEl = document.getElementById("trend-indicator");
+        if (candleData.length < 2) {
+            trendEl.textContent = "--";
+            return;
+        }
+
+        const last = candleData[candleData.length - 1].close;
+        const previous = candleData[candleData.length - 2].close;
+
+        if (last > previous) {
+            trendEl.textContent = "▲ Prix en hausse";
+            trendEl.className = "stat-value stat-up";
+        } else if (last < previous) {
+            trendEl.textContent = "▼ Prix en baisse";
+            trendEl.className = "stat-value stat-down";
+        } else {
+            trendEl.textContent = "→ Stable";
+            trendEl.className = "stat-value";
+        }
+    }
+
+    async function fetchCandles() {
+    try {
+        const res = await fetch(`/candles/?code=${CODE}&interval=${INTERVAL}&limit=200`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        if (!data.candles || data.candles.length === 0) {
+            document.getElementById("chart-error").textContent =
+                "Aucune bougie disponible pour l'instant.";
+            return;
+        }
+        document.getElementById("chart-error").textContent = "";
+
+        const candleData = data.candles.map(c => ({
+            time: Math.floor(new Date(c.period_start).getTime() / 1000),
+            open: c.open, high: c.high, low: c.low, close: c.close,
+        }));
+
+        candleSeries.setData(candleData);
+
+        const { upData, downData } = buildTrendLines(candleData);
+        upLineSeries.setData(upData);
+        downLineSeries.setData(downData);
+
+        updateTrendIndicator(candleData);
+
+        // Nouvelle série "volume" (area chart façon Cryptoast)
+        const volumeData = data.candles.map(c => ({
+            time: Math.floor(new Date(c.period_start).getTime() / 1000),
+            value: c.tick_count,
+        }));
+        volumeSeries.setData(volumeData);
+
+    } catch (err) {
+        console.error("Erreur chargement bougies:", err);
+        document.getElementById("chart-error").textContent = "Erreur: " + err.message;
+    }
+}
+
+    async function fetchStats() {
+        try {
+            const res = await fetch(`/data/?code=${CODE}&limit=1`);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+
+            const priceEl = document.getElementById("latest-price");
+            const predEl = document.getElementById("latest-prediction");
+            const changeEl = document.getElementById("predicted-change");
+
+            priceEl.textContent = data.latest_price !== null ? `$${data.latest_price.toFixed(2)}` : "N/A";
+            predEl.textContent = data.latest_prediction !== null ? `$${data.latest_prediction.toFixed(2)}` : "N/A";
+
+            if (data.latest_price !== null && data.latest_prediction !== null) {
+                const diff = data.latest_prediction - data.latest_price;
+                const pct = (diff / data.latest_price) * 100;
+                changeEl.textContent = `${diff >= 0 ? "+" : ""}${pct.toFixed(2)}%`;
+                changeEl.className = "stat-value " + (diff >= 0 ? "stat-up" : "stat-down");
+            } else {
+                changeEl.textContent = "--";
             }
 
-            // Stats simulées (pour correspondre à l'image, on met des valeurs proches)
-            function generateMockStats() {
-                const latestPrice = 94869.78; // valeur issue de l'image
-                const prediction = 94000 + Math.random() * 2000; // autour de 94k-96k
-                const diff = prediction - latestPrice;
-                const pct = (diff / latestPrice) * 100;
-                return {
-                    latest_price: latestPrice,
-                    latest_prediction: parseFloat(prediction.toFixed(2)),
-                    change_pct: parseFloat(pct.toFixed(2)),
-                };
-            }
+            document.getElementById("last-update").textContent =
+                new Date().toLocaleTimeString("fr-FR");
+        } catch (err) {
+            console.error("Erreur chargement stats:", err);
+        }
+    }
 
-            // ---------- fonctions de mise à jour (simulation sans appel réseau) ----------
-            function updateCandles() {
-                try {
-                    // on génère des données mockées
-                    const mockData = generateMockCandles(80);
-                    if (!mockData || mockData.length === 0) {
-                        document.getElementById("chart-error").textContent = "Aucune bougie disponible.";
-                        return;
-                    }
-                    document.getElementById("chart-error").textContent = "";
-                    candleSeries.setData(mockData);
-                } catch (err) {
-                    console.error("Erreur mise à jour bougies:", err);
-                    document.getElementById("chart-error").textContent = "Erreur: " + err.message;
-                }
-            }
+    function refreshAll() {
+        fetchCandles();
+        fetchStats();
+    }
 
-            function updateStats() {
-                try {
-                    const stats = generateMockStats();
-                    const priceEl = document.getElementById("latest-price");
-                    const predEl = document.getElementById("latest-prediction");
-                    const changeEl = document.getElementById("predicted-change");
+    refreshAll();
+    setInterval(refreshAll, POLL_INTERVAL_MS);
+})();
+const volumeContainer = document.getElementById("volumeChart");
+const volumeChart = LightweightCharts.createChart(volumeContainer, {
+    width: volumeContainer.clientWidth,
+    height: 160,
+    layout: {
+        background: { color: "#0b0f19" },
+        textColor: "#8b93a7",
+        fontFamily: "'Inter', system-ui, sans-serif",
+    },
+    grid: {
+        vertLines: { color: "#161b28" },
+        horzLines: { color: "#161b28" },
+    },
+    rightPriceScale: { borderColor: "#1f2534" },
+    timeScale: { borderColor: "#1f2534", timeVisible: true, secondsVisible: false },
+});
 
-                    priceEl.textContent = stats.latest_price !== undefined ? `$${stats.latest_price.toFixed(2)}` : "N/A";
-                    predEl.textContent = stats.latest_prediction !== undefined ? `$${stats.latest_prediction.toFixed(2)}` : "N/A";
+const volumeSeries = volumeChart.addAreaSeries({
+    lineColor: "#3b82f6",
+    topColor: "rgba(59, 130, 246, 0.4)",
+    bottomColor: "rgba(59, 130, 246, 0.0)",
+    lineWidth: 2,
+    priceLineVisible: false,
+});
 
-                    if (stats.latest_price !== undefined && stats.latest_prediction !== undefined) {
-                        const diff = stats.latest_prediction - stats.latest_price;
-                        const pct = (diff / stats.latest_price) * 100;
-                        changeEl.textContent = `${diff >= 0 ? "+" : ""}${pct.toFixed(2)}%`;
-                        changeEl.className = "stat-value " + (diff >= 0 ? "stat-up" : "stat-down");
-                    } else {
-                        changeEl.textContent = "--";
-                    }
+// Synchronise le défilement horizontal entre les deux graphiques
+chart.timeScale().subscribeVisibleLogicalRangeChange((range) => {
+    volumeChart.timeScale().setVisibleLogicalRange(range);
+});
+volumeChart.timeScale().subscribeVisibleLogicalRangeChange((range) => {
+    chart.timeScale().setVisibleLogicalRange(range);
+});
 
-                    document.getElementById("last-update").textContent =
-                        new Date().toLocaleTimeString("fr-FR");
-                } catch (err) {
-                    console.error("Erreur mise à jour stats:", err);
-                }
-            }
-
-            function refreshAll() {
-                updateCandles();
-                updateStats();
-            }
-
-            // lancement
-            refreshAll();
-            setInterval(refreshAll, POLL_INTERVAL_MS);
-
-            // petite correction : on ajoute aussi les valeurs de l'image dans les stats après 1s pour être sûr
-            setTimeout(() => {
-                // on force l'affichage avec les valeurs de l'image (bearish engulfing)
-                const priceEl = document.getElementById("latest-price");
-                const predEl = document.getElementById("latest-prediction");
-                const changeEl = document.getElementById("predicted-change");
-
-                // D'après l'image: 97,000.00 puis 94,869.78 etc. On montre une prédiction baissière.
-                priceEl.textContent = "$97,000.00";
-                predEl.textContent = "$94,869.78";
-                // variation: (94,869.78 - 97,000) / 97,000 = -2.196%
-                const diff = 94869.78 - 97000;
-                const pct = (diff / 97000) * 100;
-                changeEl.textContent = `${pct.toFixed(2)}%`;
-                changeEl.className = "stat-value stat-down";
-                document.getElementById("last-update").textContent =
-                    new Date().toLocaleTimeString("fr-FR");
-            }, 200);
-
-        })();
+window.addEventListener("resize", () => {
+    chart.applyOptions({ width: chartContainer.clientWidth });
+    volumeChart.applyOptions({ width: volumeContainer.clientWidth });
+});
     </script>
 
-    <!-- (optionnel) on ajoute un petit style pour l'image embedded, mais déjà fait -->
+   
 </body>
 </html>

@@ -72,4 +72,25 @@ def candles_data(request):
             for c in candles
         ]
     })
- 
+
+def candles_data(request):
+    code = request.GET.get("code", "BRENT_CRUDE_USD")
+    interval = request.GET.get("interval", "1h")
+    limit = int(request.GET.get("limit", 200))
+
+    qs = OilPriceCandle.objects.filter(code=code, interval=interval).order_by("-period_start")[:limit]
+    candles = list(reversed(qs))
+
+    return JsonResponse({
+        "candles": [
+            {
+                "period_start": c.period_start.isoformat(),
+                "open": float(c.open),
+                "high": float(c.high),
+                "low": float(c.low),
+                "close": float(c.close),
+                "tick_count": c.tick_count,
+            }
+            for c in candles
+        ]
+    }) 

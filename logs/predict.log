@@ -97345,3 +97345,1602 @@ WARNINGS:
 DEBUG .env loaded: True
 Dernier prix connu: 88.3900 (2026-07-21 06:30:45.384000+00:00)
 Prix prédit: 88.4025
+2026-07-21 06:37:17.781346: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:37:17.879996: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:37:17.880091: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:37:17.883076: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:37:17.897341: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:37:20.031144: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4000 (2026-07-21 06:36:37.169000+00:00)
+Prix prédit: 88.4029
+2026-07-21 06:38:17.692529: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:38:17.792556: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:38:17.792674: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:38:17.795527: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:38:17.809944: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:38:19.897412: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4000 (2026-07-21 06:36:37.169000+00:00)
+Prix prédit: 88.4039
+2026-07-21 06:39:18.038529: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:39:18.137530: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:39:18.137621: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:39:18.140630: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:39:18.155060: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:39:20.213563: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3100 (2026-07-21 06:38:15.614000+00:00)
+Prix prédit: 88.401
+2026-07-21 06:40:17.732343: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:40:17.854308: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:40:17.854425: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:40:17.857708: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:40:17.876826: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:40:20.114741: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2700 (2026-07-21 06:39:50.678000+00:00)
+Prix prédit: 88.3923
+2026-07-21 06:41:17.661381: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:41:17.762054: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:41:17.762147: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:41:17.764989: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:41:17.779130: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:41:19.864880: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2800 (2026-07-21 06:40:52.566000+00:00)
+Prix prédit: 88.3782
+2026-07-21 06:42:17.888338: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:42:17.998993: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:42:17.999090: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:42:18.003198: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:42:18.022358: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:42:20.057650: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2600 (2026-07-21 06:41:17.224000+00:00)
+Prix prédit: 88.3561
+2026-07-21 06:43:17.595274: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:43:17.695213: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:43:17.695328: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:43:17.698257: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:43:17.713078: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:43:19.736694: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2600 (2026-07-21 06:41:17.224000+00:00)
+Prix prédit: 88.3294
+2026-07-21 06:44:18.353996: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:44:18.454703: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:44:18.454802: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:44:18.457820: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:44:18.472491: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:44:20.494586: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2600 (2026-07-21 06:41:17.224000+00:00)
+Prix prédit: 88.3201
+2026-07-21 06:45:18.100863: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:45:18.198418: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:45:18.198520: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:45:18.201384: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:45:18.215781: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:45:20.262098: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2600 (2026-07-21 06:41:17.224000+00:00)
+Prix prédit: 88.3186
+2026-07-21 06:46:18.093548: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:46:18.193069: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:46:18.193164: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:46:18.196034: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:46:18.210741: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:46:20.256577: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2600 (2026-07-21 06:41:17.224000+00:00)
+Prix prédit: 88.3145
+2026-07-21 06:47:17.835827: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:47:17.932961: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:47:17.933063: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:47:17.935950: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:47:17.950498: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:47:19.983829: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 06:46:26.996000+00:00)
+Prix prédit: 88.3191
+2026-07-21 06:48:17.571522: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:48:17.668626: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:48:17.668728: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:48:17.671615: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:48:17.686133: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:48:19.732536: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 06:46:26.996000+00:00)
+Prix prédit: 88.3286
+2026-07-21 06:49:18.307255: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:49:18.406038: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:49:18.406140: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:49:18.409007: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:49:18.423921: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:49:20.462603: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 06:46:26.996000+00:00)
+Prix prédit: 88.3426
+2026-07-21 06:50:18.037617: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:50:18.137555: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:50:18.137646: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:50:18.140493: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:50:18.155020: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:50:20.211651: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 06:46:26.996000+00:00)
+Prix prédit: 88.3607
+2026-07-21 06:51:18.115862: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:51:18.215456: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:51:18.215553: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:51:18.218427: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:51:18.233087: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:51:20.373322: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:20.968000+00:00)
+Prix prédit: 88.3844
+2026-07-21 06:52:17.941343: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:52:18.039178: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:52:18.039280: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:52:18.042179: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:52:18.056491: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:52:20.092270: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:42.854000+00:00)
+Prix prédit: 88.3892
+2026-07-21 06:53:17.944759: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:53:18.044238: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:53:18.044357: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:53:18.047343: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:53:18.062023: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:53:20.110849: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:42.854000+00:00)
+Prix prédit: 88.3963
+2026-07-21 06:54:17.731211: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:54:17.830551: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:54:17.830646: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:54:17.833489: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:54:17.848347: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:54:19.878968: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:42.854000+00:00)
+Prix prédit: 88.4054
+2026-07-21 06:55:18.402177: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:55:18.502623: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:55:18.502726: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:55:18.505649: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:55:18.520461: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:55:20.573603: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:42.854000+00:00)
+Prix prédit: 88.4161
+2026-07-21 06:56:17.477991: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:56:17.576518: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:56:17.576607: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:56:17.579421: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:56:17.594079: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:56:19.642518: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:42.854000+00:00)
+Prix prédit: 88.4161
+2026-07-21 06:57:18.184125: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:57:18.281724: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:57:18.281815: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:57:18.284621: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:57:18.299172: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:57:20.319281: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4100 (2026-07-21 06:50:42.854000+00:00)
+Prix prédit: 88.4161
+2026-07-21 06:58:17.890667: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:58:17.988542: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:58:17.988642: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:58:17.991458: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:58:18.006044: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:58:20.021851: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5400 (2026-07-21 06:56:57.158000+00:00)
+Prix prédit: 88.4221
+2026-07-21 06:59:17.615893: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:59:17.713875: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 06:59:17.713961: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 06:59:17.716746: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 06:59:17.731274: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 06:59:19.749960: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5400 (2026-07-21 06:56:57.158000+00:00)
+Prix prédit: 88.4342
+2026-07-21 07:00:18.293245: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:00:18.391540: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:00:18.391633: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:00:18.394463: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:00:18.408900: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:00:20.431555: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5400 (2026-07-21 06:56:57.158000+00:00)
+Prix prédit: 88.4522
+2026-07-21 07:01:17.569317: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:01:17.674973: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:01:17.675076: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:01:17.678101: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:01:17.694699: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:01:19.744600: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5400 (2026-07-21 06:56:57.158000+00:00)
+Prix prédit: 88.4522
+2026-07-21 07:02:18.223593: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:02:18.320752: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:02:18.320842: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:02:18.323661: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:02:18.338223: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:02:20.355743: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4300 (2026-07-21 07:00:49.143000+00:00)
+Prix prédit: 88.4704
+2026-07-21 07:03:17.900810: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:03:17.998031: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:03:17.998124: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:03:18.000950: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:03:18.015242: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:03:20.038417: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4400 (2026-07-21 07:02:26.477000+00:00)
+Prix prédit: 88.4878
+2026-07-21 07:04:17.646125: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:04:17.743321: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:04:17.743412: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:04:17.746204: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:04:17.760389: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:04:19.775355: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4400 (2026-07-21 07:02:26.477000+00:00)
+Prix prédit: 88.4738
+2026-07-21 07:05:18.298622: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:05:18.398667: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:05:18.398755: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:05:18.401571: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:05:18.415980: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:05:20.426034: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4400 (2026-07-21 07:02:26.477000+00:00)
+Prix prédit: 88.4556
+2026-07-21 07:06:17.542451: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:06:17.639766: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:06:17.639861: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:06:17.642680: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:06:17.657048: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:06:19.670177: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4400 (2026-07-21 07:02:26.477000+00:00)
+Prix prédit: 88.4342
+2026-07-21 07:07:18.179891: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:07:18.278960: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:07:18.279088: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:07:18.281917: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:07:18.296130: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:07:20.335572: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.4400 (2026-07-21 07:02:26.477000+00:00)
+Prix prédit: 88.4363
+2026-07-21 07:08:17.902099: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:08:18.001017: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:08:18.001111: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:08:18.003923: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:08:18.018111: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:08:20.037623: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.447
+2026-07-21 07:09:17.632798: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:09:17.730894: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:09:17.730988: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:09:17.733790: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:09:17.748222: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:09:19.768586: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.4686
+2026-07-21 07:10:18.357012: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:10:18.454127: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:10:18.454226: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:10:18.457062: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:10:18.471611: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:10:20.492783: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.5004
+2026-07-21 07:11:17.673499: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:11:17.770980: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:11:17.771073: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:11:17.773861: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:11:17.788009: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:11:19.797496: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.5401
+2026-07-21 07:12:18.339517: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:12:18.440117: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:12:18.440215: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:12:18.443087: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:12:18.457685: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:12:20.473180: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.5851
+2026-07-21 07:13:17.940647: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:13:18.040546: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:13:18.040638: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:13:18.043632: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:13:18.057938: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:13:20.077153: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.5851
+2026-07-21 07:14:17.494946: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:14:17.592278: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:14:17.592387: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:14:17.595204: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:14:17.609449: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:14:19.626403: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.5851
+2026-07-21 07:15:18.115341: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:15:18.215513: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:15:18.215610: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:15:18.218503: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:15:18.233021: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:15:20.561755: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6800 (2026-07-21 07:07:25.244000+00:00)
+Prix prédit: 88.5851
+2026-07-21 07:16:17.603338: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:16:17.703158: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:16:17.703259: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:16:17.706103: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:16:17.720765: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:16:19.723349: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.7300 (2026-07-21 07:14:39.486000+00:00)
+Prix prédit: 88.5868
+2026-07-21 07:17:18.186141: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:17:18.283488: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:17:18.283586: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:17:18.286424: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:17:18.300905: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:17:20.310622: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.7300 (2026-07-21 07:14:39.486000+00:00)
+Prix prédit: 88.5904
+2026-07-21 07:18:17.840799: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:18:17.937953: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:18:17.938050: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:18:17.940981: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:18:17.955338: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:18:19.987010: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.7300 (2026-07-21 07:14:39.486000+00:00)
+Prix prédit: 88.596
+2026-07-21 07:19:17.522836: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:19:17.622008: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:19:17.622110: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:19:17.624997: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:19:17.639657: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:19:19.664968: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.7300 (2026-07-21 07:14:39.486000+00:00)
+Prix prédit: 88.6032
+2026-07-21 07:20:18.158053: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:20:18.256002: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:20:18.256087: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:20:18.258905: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:20:18.273469: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:20:20.287672: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.7300 (2026-07-21 07:14:39.486000+00:00)
+Prix prédit: 88.6118
+2026-07-21 07:21:17.695079: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:21:17.791762: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:21:17.791860: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:21:17.794676: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:21:17.808952: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:21:19.825960: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6175
+2026-07-21 07:22:18.236520: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:22:18.333541: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:22:18.333626: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:22:18.336408: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:22:18.350617: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:22:20.351895: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6291
+2026-07-21 07:23:17.804614: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:23:17.903999: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:23:17.904097: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:23:17.907038: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:23:17.921423: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:23:19.948776: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6465
+2026-07-21 07:24:17.409834: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:24:17.507065: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:24:17.507159: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:24:17.510070: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:24:17.524514: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:24:19.541502: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6689
+2026-07-21 07:25:18.073188: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:25:18.170454: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:25:18.170548: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:25:18.173375: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:25:18.187858: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:25:20.204748: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6947
+2026-07-21 07:26:17.628618: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:26:17.725497: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:26:17.725582: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:26:17.728337: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:26:17.742701: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:26:19.762940: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6947
+2026-07-21 07:27:18.323029: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:27:18.422432: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:27:18.422558: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:27:18.425438: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:27:18.440191: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:27:20.454794: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.9100 (2026-07-21 07:20:29.406000+00:00)
+Prix prédit: 88.6947
+2026-07-21 07:28:17.942814: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:28:18.039523: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:28:18.039617: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:28:18.042425: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:28:18.056771: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:28:20.070028: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2600 (2026-07-21 07:26:44.746000+00:00)
+Prix prédit: 88.7026
+2026-07-21 07:29:17.651062: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:29:17.752055: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:29:17.752157: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:29:17.755036: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:29:17.769542: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:29:19.770615: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2600 (2026-07-21 07:26:44.746000+00:00)
+Prix prédit: 88.7182
+2026-07-21 07:30:18.241328: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:30:18.338761: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:30:18.338869: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:30:18.341711: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:30:18.356128: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:30:20.372091: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2600 (2026-07-21 07:26:44.746000+00:00)
+Prix prédit: 88.7415
+2026-07-21 07:31:17.789722: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:31:17.889467: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:31:17.889567: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:31:17.892390: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:31:17.907013: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:31:19.943784: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.1700 (2026-07-21 07:30:44.971000+00:00)
+Prix prédit: 88.7699
+2026-07-21 07:32:17.557096: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:32:17.656296: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:32:17.656383: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:32:17.659185: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:32:17.673485: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:32:19.698147: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.1700 (2026-07-21 07:30:44.971000+00:00)
+Prix prédit: 88.8013
+2026-07-21 07:33:18.286627: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:33:18.384182: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:33:18.384310: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:33:18.387109: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:33:18.401851: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:33:20.421075: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.1700 (2026-07-21 07:30:44.971000+00:00)
+Prix prédit: 88.797
+2026-07-21 07:34:17.936353: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:34:18.034122: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:34:18.034218: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:34:18.037072: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:34:18.051410: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:34:20.072337: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.1700 (2026-07-21 07:30:44.971000+00:00)
+Prix prédit: 88.7906
+2026-07-21 07:35:17.500552: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:35:17.598587: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:35:17.598680: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:35:17.601503: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:35:17.615904: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:35:19.641416: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.1700 (2026-07-21 07:30:44.971000+00:00)
+Prix prédit: 88.782
+2026-07-21 07:36:18.274743: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:36:18.372116: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:36:18.372207: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:36:18.375050: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:36:18.389231: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:36:20.398227: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2500 (2026-07-21 07:35:28.706000+00:00)
+Prix prédit: 88.7833
+2026-07-21 07:37:17.889248: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:37:17.987314: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:37:17.987428: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:37:17.990759: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:37:18.004972: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:37:20.016535: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2500 (2026-07-21 07:35:28.706000+00:00)
+Prix prédit: 88.7858
+2026-07-21 07:38:17.432845: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:38:17.530100: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:38:17.530200: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:38:17.533055: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:38:17.547386: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:38:19.558994: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2500 (2026-07-21 07:35:28.706000+00:00)
+Prix prédit: 88.7898
+2026-07-21 07:39:18.011911: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:39:18.110166: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:39:18.110256: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:39:18.113107: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:39:18.127688: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:39:20.144996: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.796
+2026-07-21 07:40:17.672304: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:40:17.770424: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:40:17.770513: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:40:17.773332: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:40:17.787551: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:40:19.809900: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.804
+2026-07-21 07:41:17.379726: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:41:17.477233: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:41:17.477358: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:41:17.480182: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:41:17.494734: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:41:19.514991: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8054
+2026-07-21 07:42:18.095193: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:42:18.192615: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:42:18.192708: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:42:18.195647: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:42:18.209834: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:42:20.223744: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8074
+2026-07-21 07:43:17.716170: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:43:17.813327: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:43:17.813421: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:43:17.816262: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:43:17.830657: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:43:19.852162: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:44:18.326354: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:44:18.424346: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:44:18.424445: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:44:18.427267: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:44:18.441911: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:44:20.462738: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:45:17.973181: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:45:18.072856: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:45:18.072951: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:45:18.075765: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:45:18.090045: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:45:20.098954: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:46:17.753924: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:46:17.854243: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:46:17.854341: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:46:17.857106: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:46:17.871759: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:46:19.876757: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:47:18.304283: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:47:18.404824: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:47:18.404920: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:47:18.407811: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:47:18.422587: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:47:20.432490: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:48:17.896927: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:48:17.997549: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:48:17.997646: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:48:18.000676: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:48:18.015726: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:48:20.020913: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:49:17.450538: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:49:17.550949: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:49:17.551041: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:49:17.553928: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:49:17.568594: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:49:19.592473: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:50:18.048046: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:50:18.148915: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:50:18.149020: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:50:18.151823: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:50:18.166250: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:50:20.183214: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 89.2800 (2026-07-21 07:38:12.993000+00:00)
+Prix prédit: 88.8099
+2026-07-21 07:51:18.028025: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:51:18.124385: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:51:18.124480: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:51:18.127279: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:51:18.141561: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:51:20.152064: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.7992
+2026-07-21 07:52:17.625455: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:52:17.723720: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:52:17.723809: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:52:17.726595: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:52:17.740908: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:52:19.748128: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.7763
+2026-07-21 07:53:18.236646: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:53:18.334462: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:53:18.334561: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:53:18.337735: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:53:18.352261: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:53:20.356224: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.7341
+2026-07-21 07:54:17.900402: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:54:17.996982: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:54:17.997075: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:54:17.999888: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:54:18.014265: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:54:20.042760: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.663
+2026-07-21 07:55:17.488964: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:55:17.588057: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:55:17.588155: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:55:17.591026: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:55:17.605232: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:55:19.642948: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 07:56:17.399976: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:56:17.497201: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:56:17.497309: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:56:17.500167: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:56:17.514660: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:56:19.528009: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 07:57:18.031391: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:57:18.130411: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:57:18.130498: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:57:18.133312: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:57:18.147717: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:57:20.157951: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 07:58:17.740049: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:58:17.838857: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:58:17.838957: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:58:17.841803: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:58:17.856432: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:58:19.861642: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 07:59:17.528081: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:59:17.629372: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 07:59:17.629464: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 07:59:17.632332: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 07:59:17.646741: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 07:59:19.743886: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 08:00:17.514556: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:00:17.618872: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:00:17.618967: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:00:17.622385: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:00:17.638174: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:00:19.786595: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 08:01:18.287476: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:01:18.396513: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:01:18.396605: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:01:18.399427: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:01:18.419877: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:01:20.675252: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.6300 (2026-07-21 07:50:40.759000+00:00)
+Prix prédit: 88.5567
+2026-07-21 08:02:18.348310: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:02:18.504634: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:02:18.504738: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:02:18.509247: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:02:18.527430: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:02:21.700931: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5900 (2026-07-21 08:00:41.004000+00:00)
+Prix prédit: 88.5552
+2026-07-21 08:03:18.629073: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:03:18.794204: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:03:18.794346: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:03:18.798609: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:03:18.822405: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:03:21.263460: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5000 (2026-07-21 08:02:58.629000+00:00)
+Prix prédit: 88.5484
+2026-07-21 08:04:18.121564: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:04:18.222346: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:04:18.222443: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:04:18.225315: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:04:18.239747: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:04:20.458543: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5000 (2026-07-21 08:02:58.629000+00:00)
+Prix prédit: 88.5361
+2026-07-21 08:05:18.430926: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:05:18.531207: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:05:18.531308: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:05:18.534127: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:05:18.548645: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:05:20.694727: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.5000 (2026-07-21 08:02:58.629000+00:00)
+Prix prédit: 88.518
+2026-07-21 08:06:18.342330: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:06:18.477567: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:06:18.477697: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:06:18.482751: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:06:18.507341: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:06:20.720722: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3800 (2026-07-21 08:05:26.739000+00:00)
+Prix prédit: 88.4893
+2026-07-21 08:07:18.373307: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:07:18.477310: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:07:18.477403: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:07:18.480245: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:07:18.495334: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:07:20.751509: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3800 (2026-07-21 08:05:26.739000+00:00)
+Prix prédit: 88.4597
+2026-07-21 08:08:18.016053: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:08:18.116825: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:08:18.116927: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:08:18.120041: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:08:18.135624: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:08:20.387175: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.442
+2026-07-21 08:09:17.833063: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:09:17.943485: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:09:17.943588: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:09:17.946449: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:09:17.961163: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:09:20.204949: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.4184
+2026-07-21 08:10:17.529594: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:10:17.635751: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:10:17.635869: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:10:17.639138: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:10:17.655452: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:10:19.966646: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.3899
+2026-07-21 08:11:18.070609: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:11:18.184387: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:11:18.184509: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:11:18.188694: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:11:18.208513: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:11:20.790793: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.3863
+2026-07-21 08:12:17.902339: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:12:18.008607: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:12:18.008722: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:12:18.012996: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:12:18.027649: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:12:20.343696: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.382
+2026-07-21 08:13:18.415366: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:13:18.547147: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:13:18.547246: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:13:18.550225: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:13:18.565556: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:13:20.939672: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.382
+2026-07-21 08:14:17.792355: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:14:17.892485: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:14:17.892580: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:14:17.895381: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:14:17.910119: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:14:20.178178: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.382
+2026-07-21 08:15:17.594138: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:15:17.692896: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:15:17.692998: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:15:17.695867: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:15:17.710517: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:15:19.822772: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3600 (2026-07-21 08:07:40.875000+00:00)
+Prix prédit: 88.382
+2026-07-21 08:16:17.876872: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:16:18.006549: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:16:18.006650: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:16:18.009534: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:16:18.024149: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:16:20.264369: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1000 (2026-07-21 08:14:42.486000+00:00)
+Prix prédit: 88.3695
+2026-07-21 08:17:17.994633: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:17:18.124049: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:17:18.124165: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:17:18.127840: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:17:18.143308: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:17:20.473206: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1000 (2026-07-21 08:14:42.486000+00:00)
+Prix prédit: 88.3444
+2026-07-21 08:18:18.467192: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:18:18.634059: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:18:18.634208: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:18:18.639230: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:18:18.664514: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:18:21.680566: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1000 (2026-07-21 08:14:42.486000+00:00)
+Prix prédit: 88.3444
+2026-07-21 08:19:17.991705: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:19:18.099301: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:19:18.099389: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:19:18.102212: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:19:18.116884: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:19:20.436516: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:17:46.559000+00:00)
+Prix prédit: 88.3017
+2026-07-21 08:20:18.125408: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:20:18.290849: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:20:18.290982: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:20:18.295206: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:20:18.319964: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:20:21.107759: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:17:46.559000+00:00)
+Prix prédit: 88.2456
+2026-07-21 08:21:18.014623: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:21:18.130389: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:21:18.130492: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:21:18.134313: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:21:18.151742: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:21:20.563637: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1888
+2026-07-21 08:22:17.766965: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:22:17.918903: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:22:17.919061: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:22:17.922078: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:22:17.936664: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:22:20.249529: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1863
+2026-07-21 08:23:17.825450: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:23:17.953751: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:23:17.953838: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:23:17.957165: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:23:17.974319: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:23:20.288051: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1872
+2026-07-21 08:24:18.269182: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:24:18.368933: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:24:18.369031: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:24:18.371954: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:24:18.386848: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:24:20.983517: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1872
+2026-07-21 08:25:17.737999: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:25:17.852046: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:25:17.852159: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:25:17.854972: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:25:17.870889: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:25:20.104712: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1872
+2026-07-21 08:26:17.744106: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:26:17.841792: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:26:17.841895: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:26:17.844766: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:26:17.859349: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:26:20.229138: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1872
+2026-07-21 08:27:18.494471: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:27:18.612030: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:27:18.612125: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:27:18.615127: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:27:18.630194: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:27:21.283393: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 87.9600 (2026-07-21 08:20:28.887000+00:00)
+Prix prédit: 88.1872
+2026-07-21 08:28:18.064725: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:28:18.166248: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:28:18.166397: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:28:18.169309: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:28:18.185874: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:28:20.861020: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:27:45.966000+00:00)
+Prix prédit: 88.1878
+2026-07-21 08:29:18.007707: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:29:18.111111: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:29:18.111210: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:29:18.114036: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:29:18.128959: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:29:20.592641: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:27:45.966000+00:00)
+Prix prédit: 88.1866
+2026-07-21 08:30:17.934051: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:30:18.041005: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:30:18.041103: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:30:18.044056: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:30:18.058701: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:30:20.481795: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:27:45.966000+00:00)
+Prix prédit: 88.2007
+2026-07-21 08:31:18.099448: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:31:18.208994: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:31:18.209094: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:31:18.212530: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:31:18.227758: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:31:20.566508: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:27:45.966000+00:00)
+Prix prédit: 88.2419
+2026-07-21 08:32:18.026027: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:32:18.132949: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:32:18.133066: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:32:18.137072: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:32:18.151773: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:32:20.452406: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1900 (2026-07-21 08:30:37.262000+00:00)
+Prix prédit: 88.293
+2026-07-21 08:33:17.825189: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:33:17.944553: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:33:17.944655: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:33:17.948151: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:33:17.963531: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:33:20.412139: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1900 (2026-07-21 08:30:37.262000+00:00)
+Prix prédit: 88.2893
+2026-07-21 08:34:18.677695: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:34:18.794385: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:34:18.794479: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:34:18.797411: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:34:18.814602: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:34:21.145868: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1900 (2026-07-21 08:30:37.262000+00:00)
+Prix prédit: 88.2839
+2026-07-21 08:35:18.205648: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:35:18.371936: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:35:18.372067: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:35:18.375261: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:35:18.393909: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:35:21.001897: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.1900 (2026-07-21 08:30:37.262000+00:00)
+Prix prédit: 88.2771
+2026-07-21 08:36:18.404601: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:36:18.516151: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:36:18.516240: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:36:18.519085: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:36:18.535832: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:36:21.111002: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:35:12.727000+00:00)
+Prix prédit: 88.271
+2026-07-21 08:37:18.721664: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:37:18.840029: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:37:18.840147: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:37:18.843819: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:37:18.860989: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:37:20.983688: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:35:12.727000+00:00)
+Prix prédit: 88.2746
+2026-07-21 08:38:18.262942: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:38:18.385088: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:38:18.385218: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:38:18.389061: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:38:18.406396: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:38:21.367491: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.2300 (2026-07-21 08:35:12.727000+00:00)
+Prix prédit: 88.2799
+2026-07-21 08:39:17.620261: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:39:17.734872: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-07-21 08:39:17.735147: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-07-21 08:39:17.739478: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-07-21 08:39:17.758004: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-07-21 08:39:19.862753: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+Dernier prix connu: 88.3700 (2026-07-21 08:38:47.393000+00:00)
+Prix prédit: 88.2931

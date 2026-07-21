@@ -43,6 +43,7 @@ class Command(BaseCommand):
                     "high": max(prices),
                     "low": min(prices),
                     "close": prices[-1],
+                    "tick_count": len(prices),
                 },
             )
             created += was_created

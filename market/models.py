@@ -21,18 +21,16 @@ class OilPrice(models.Model):
 
 
 
-
 class OilPriceCandle(models.Model):
-    """Bougie OHLC agrégée à partir des points OilPrice sur une période donnée."""
-
     code = models.CharField(max_length=20, default="BRENT_CRUDE_USD")
-    period_start = models.DateTimeField()  # début de la bougie (ex: début de l'heure)
-    interval = models.CharField(max_length=10, default="1h")  # "1m", "15m", "1h", "1d"
+    period_start = models.DateTimeField()
+    interval = models.CharField(max_length=10, default="1h")
 
     open = models.DecimalField(max_digits=12, decimal_places=4)
     high = models.DecimalField(max_digits=12, decimal_places=4)
     low = models.DecimalField(max_digits=12, decimal_places=4)
     close = models.DecimalField(max_digits=12, decimal_places=4)
+    tick_count = models.IntegerField(default=0)  # nombre de points agrégés
 
     created_at = models.DateTimeField(auto_now_add=True)
 
