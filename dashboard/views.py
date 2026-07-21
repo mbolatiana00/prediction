@@ -21,7 +21,7 @@ def dashboard_data(request):
 
     prices_qs = (
         OilPrice.objects.filter(code=code)
-        .order_by("-fetched_at")[:limit]
+        .order_by("-fetched_at")#[:limit]
     )
     prices = list(reversed(prices_qs))  # ordre chronologique croissant
 
