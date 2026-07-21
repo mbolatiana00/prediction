@@ -171,7 +171,7 @@
 
         <div class="dashboard-header">
             <h1>
-                Brent Crude <span class="ticker">BRENT_CRUDE_USD</span>
+                Brent Crude <span class="ticker">prediction petrol en usd</span>
             </h1>
             <div class="header-badges">
                 <span class="badge-live">● LIVE</span>
@@ -222,13 +222,13 @@
     <script>
        (function () {
     const CODE = "BRENT_CRUDE_USD";
-    const INTERVAL = "1h";
-    const POLL_INTERVAL_MS = 10000;
+    const INTERVAL = "1s";
+    const POLL_INTERVAL_MS = 20000;
 
     const chartContainer = document.getElementById("candleChart");
     const chart = LightweightCharts.createChart(chartContainer, {
         width: chartContainer.clientWidth,
-        height: 440,
+        height: chartContainer.clientHeight,
         layout: {
             background: { color: "#0b0f19" },
             textColor: "#8b93a7",

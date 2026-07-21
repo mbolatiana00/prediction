@@ -94351,3 +94351,1207 @@ DEBUG .env loaded: True
 DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
 DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
 DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.84 USD @ 2026-07-21 12:52:15.930726+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 504
+Traceback (most recent call last):
+  File "/home/mbola/.local/lib/python3.10/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/mbola/Bureau/python/petrolprediction/manage.py", line 22, in <module>
+    main()
+  File "/home/mbola/Bureau/python/petrolprediction/manage.py", line 18, in main
+    execute_from_command_line(sys.argv)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/__init__.py", line 442, in execute_from_command_line
+    utility.execute()
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/__init__.py", line 436, in execute
+    self.fetch_command(subcommand).run_from_argv(self.argv)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/base.py", line 420, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/home/mbola/Bureau/python/petrolprediction/market/management/commands/fetch_oil_prices.py", line 23, in handle
+    raw = client.fetch_latest(by_code=options.get("code"))
+  File "/home/mbola/Bureau/python/petrolprediction/market/services/oilprice_client.py", line 35, in fetch_latest
+    return response.json()
+  File "/home/mbola/.local/lib/python3.10/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.84 USD @ 2026-07-21 12:59:06.432052+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.84 USD @ 2026-07-21 13:00:11.012680+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.01 USD @ 2026-07-21 13:04:04.059032+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.01 USD @ 2026-07-21 13:05:08.358081+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:06:09.552984+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:07:03.727131+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:08:03.554018+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:09:05.977807+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:10:04.106373+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:11:04.938009+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:12:03.994860+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:13:10.026386+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.83 USD @ 2026-07-21 13:14:07.349728+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 13:15:03.898683+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 13:16:13.743341+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 13:17:13.028367+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 13:18:03.819347+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 13:19:03.784352+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 13:20:16.438576+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.24 USD @ 2026-07-21 13:21:16.359214+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.24 USD @ 2026-07-21 13:22:13.537403+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.24 USD @ 2026-07-21 13:23:08.370098+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.24 USD @ 2026-07-21 13:24:04.498340+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.24 USD @ 2026-07-21 13:25:08.859625+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.24 USD @ 2026-07-21 13:26:08.777373+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.89 USD @ 2026-07-21 13:27:04.379065+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.89 USD @ 2026-07-21 13:28:04.370262+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.89 USD @ 2026-07-21 13:29:03.891449+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.89 USD @ 2026-07-21 13:30:05.054685+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.95 USD @ 2026-07-21 13:36:05.850429+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.95 USD @ 2026-07-21 13:37:04.764269+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.95 USD @ 2026-07-21 13:38:03.967880+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 90.95 USD @ 2026-07-21 13:39:14.169571+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.11 USD @ 2026-07-21 13:40:03.632197+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.11 USD @ 2026-07-21 13:41:03.956988+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.11 USD @ 2026-07-21 13:42:03.534086+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 504
+Traceback (most recent call last):
+  File "/home/mbola/.local/lib/python3.10/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/mbola/Bureau/python/petrolprediction/manage.py", line 22, in <module>
+    main()
+  File "/home/mbola/Bureau/python/petrolprediction/manage.py", line 18, in main
+    execute_from_command_line(sys.argv)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/__init__.py", line 442, in execute_from_command_line
+    utility.execute()
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/__init__.py", line 436, in execute
+    self.fetch_command(subcommand).run_from_argv(self.argv)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/base.py", line 420, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/home/mbola/Bureau/python/petrolprediction/market/management/commands/fetch_oil_prices.py", line 23, in handle
+    raw = client.fetch_latest(by_code=options.get("code"))
+  File "/home/mbola/Bureau/python/petrolprediction/market/services/oilprice_client.py", line 35, in fetch_latest
+    return response.json()
+  File "/home/mbola/.local/lib/python3.10/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.01 USD @ 2026-07-21 13:49:10.230459+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.01 USD @ 2026-07-21 13:50:10.605800+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.18 USD @ 2026-07-21 13:53:11.033700+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.18 USD @ 2026-07-21 13:54:09.231883+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.18 USD @ 2026-07-21 13:55:04.912161+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.45 USD @ 2026-07-21 13:56:08.115273+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.45 USD @ 2026-07-21 13:57:05.638704+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.45 USD @ 2026-07-21 13:58:12.132501+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.45 USD @ 2026-07-21 13:59:03.941703+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.45 USD @ 2026-07-21 14:00:03.424835+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.31 USD @ 2026-07-21 14:03:08.968383+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.26 USD @ 2026-07-21 14:04:04.763254+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.26 USD @ 2026-07-21 14:05:03.860120+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:06:05.045694+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:07:05.371611+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:08:03.691223+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:09:04.355854+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:10:03.492747+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:11:03.961821+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:12:04.390918+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:13:03.569669+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.08 USD @ 2026-07-21 14:14:03.806471+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.38 USD @ 2026-07-21 14:20:07.597975+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.34 USD @ 2026-07-21 14:24:16.321720+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.34 USD @ 2026-07-21 14:25:09.841415+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 504
+Traceback (most recent call last):
+  File "/home/mbola/.local/lib/python3.10/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/mbola/Bureau/python/petrolprediction/manage.py", line 22, in <module>
+    main()
+  File "/home/mbola/Bureau/python/petrolprediction/manage.py", line 18, in main
+    execute_from_command_line(sys.argv)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/__init__.py", line 442, in execute_from_command_line
+    utility.execute()
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/__init__.py", line 436, in execute
+    self.fetch_command(subcommand).run_from_argv(self.argv)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/base.py", line 420, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "/home/mbola/.local/lib/python3.10/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/home/mbola/Bureau/python/petrolprediction/market/management/commands/fetch_oil_prices.py", line 23, in handle
+    raw = client.fetch_latest(by_code=options.get("code"))
+  File "/home/mbola/Bureau/python/petrolprediction/market/services/oilprice_client.py", line 35, in fetch_latest
+    return response.json()
+  File "/home/mbola/.local/lib/python3.10/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.2 USD @ 2026-07-21 14:32:14.046475+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+Erreur lors de l'appel OilPriceAPI: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+Échec de récupération: HTTPSConnectionPool(host='api.oilpriceapi.com', port=443): Read timed out. (read timeout=15)
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.2 USD @ 2026-07-21 14:34:07.174855+00:00
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+DEBUG api_key repr: 'a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'
+DEBUG headers: {'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG base_url: https://api.oilpriceapi.com/v1/prices/latest
+DEBUG request headers sent: {'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Token a51f04176b2b8a8962a3cb10415d63f5b57e2d05ce4aae54a3613411288038fd'}
+DEBUG status code: 200
+Nouveau prix enregistré: BRENT_CRUDE_USD - 91.2 USD @ 2026-07-21 14:35:05.320144+00:00
