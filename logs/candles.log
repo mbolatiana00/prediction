@@ -12789,3 +12789,63 @@ WARNINGS:
 ?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
 DEBUG .env loaded: True
 10 bougies créées, 153 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+5 bougies créées, 163 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+5 bougies créées, 168 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+4 bougies créées, 173 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+5 bougies créées, 177 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+0 bougies créées, 182 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+2 bougies créées, 182 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+5 bougies créées, 184 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+5 bougies créées, 189 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+5 bougies créées, 194 mises à jour.
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory '/home/mbola/Bureau/python/petrolprediction/static' in the STATICFILES_DIRS setting does not exist.
+DEBUG .env loaded: True
+4 bougies créées, 199 mises à jour.
